@@ -1,4 +1,4 @@
-This page provides a basic overview of loading and running 3rd party Adobe® Photoshop®-compatible filters in C#.
+This page provides a basic overview of loading and running 3rd party 8bf filters in C#.
 
 ## Contents
 
