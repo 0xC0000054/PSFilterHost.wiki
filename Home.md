@@ -8,4 +8,4 @@ The API documentation is available in the download as a CHM file.
 
 ## More Information:
 
-[[Debugging-Plugins-under-the-Example-Host]]
+[[Debugging Plugins under the Example Host]]
