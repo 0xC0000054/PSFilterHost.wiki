@@ -112,7 +112,7 @@ private void UpdateFilterProgress(object sender, FilterProgressEventArgs e)
 ```
 ### Properties
 
-The _HostInfo_ property allows the filter to retrieve information about the current document from the host, such as the title and preferred ruler measurement unit.
+The _HostInfo_ property allows the filter to retrieve information from the host, such as the title of the current document and the preferred ruler measurement unit.
 ```c#
 this.hostInfo = new HostInformation();
 this.hostInfo.Title = this.imageFileName;
