@@ -149,11 +149,7 @@ using (PSFilterHost host = new PSFilterHost(sourceImage, foreColor, backC
         host.FilterParameters = this.filterParameters[pluginData];
     }
 
-    if ((this.pseudoResources != null) && this.pseudoResources.Count > 0)
-    {
-        host.PseudoResources = this.pseudoResources;
-    }
-
+    host.PseudoResources = this.pseudoResources;
     host.HostInfo = this.hostInfo;
     if  (this.hostColorProfiles != null)
     {
